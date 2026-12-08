@@ -246,11 +246,9 @@ exclude:
   - README.md
   - readme_preview/
   - vendor
-  - _pages/projects.md
   - _pages/teaching.md
   - _pages/dropdown.md
   - _pages/profiles.md
-  - _projects/
   - _teaching/
 keep_files:
   - CNAME
@@ -290,7 +288,7 @@ sass:
 # -----------------------------------------------------------------------------
 
 jekyll-minifier:
-  exclude: ["robots.txt", "assets/js/search/*.js"]
+  exclude: ["robots.txt", "assets/js/search/*.js", "assets/sigbovik/*.html"]
   uglifier_args:
     harmony: true
 

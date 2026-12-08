@@ -1,0 +1,130 @@
+<style>
+  .viz-wrap {
+    --s0: #a3a3a3;
+    --s1: #257de0;
+    --s2: #f47230;
+    margin: 1.2rem 0 1.6rem;
+  }
+  html[data-theme="dark"] .viz-wrap {
+    --s0: #6b6b70;
+    --s1: #338ced;
+    --s2: #e76624;
+  }
+  .viz-wrap svg.viz {
+    width: 100%;
+    height: auto;
+    display: block;
+    font-family: inherit;
+  }
+  .viz .grid {
+    stroke: var(--global-divider-color);
+    stroke-width: 1;
+  }
+  .viz .tick {
+    fill: var(--global-text-color-light);
+    font-size: 12px;
+  }
+  .viz .lab {
+    fill: var(--global-text-color);
+    font-size: 13.5px;
+  }
+  .viz .val {
+    fill: var(--global-text-color);
+    font-size: 13px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+  .viz .s0 { fill: var(--s0); }
+  .viz .s1 { fill: var(--s1); }
+  .viz .s2 { fill: var(--s2); }
+  .viz path.line { fill: none; stroke-width: 2; }
+  .viz path.line.s0 { stroke: var(--s0); }
+  .viz path.line.s1 { stroke: var(--s1); }
+  .viz path.line.s2 { stroke: var(--s2); }
+  .viz .dot { stroke: var(--global-bg-color); stroke-width: 2; }
+  .viz .conn { stroke: var(--global-divider-color); stroke-width: 3; }
+  .viz .hit:hover rect[fill="transparent"] { fill: var(--global-divider-color); fill-opacity: 0.35; }
+  .viz-cap {
+    font-size: 0.85rem;
+    color: var(--global-text-color-light);
+    margin-top: 0.4rem;
+  }
+  .stat-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 0.8rem;
+    margin: 1.2rem 0 1.4rem;
+  }
+  .stat {
+    border: 1px solid var(--global-divider-color);
+    border-radius: 8px;
+    padding: 0.7rem 0.9rem;
+  }
+  .stat b {
+    display: block;
+    font-size: 1.7rem;
+    line-height: 1.1;
+    color: var(--global-theme-color);
+    font-variant-numeric: tabular-nums;
+  }
+  .stat span {
+    font-size: 0.85rem;
+    color: var(--global-text-color-light);
+  }
+  .paper {
+    border-top: 1px solid var(--global-divider-color);
+    padding-top: 1.6rem;
+    margin-top: 2.2rem;
+  }
+  .paper .kicker {
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.75rem;
+    color: var(--global-theme-color);
+    font-weight: 600;
+  }
+  .abstract {
+    border-left: 3px solid var(--global-theme-color);
+    padding: 0.2rem 0 0.2rem 1rem;
+    font-style: italic;
+    margin: 1rem 0 1.4rem;
+  }
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 0.8rem;
+    margin: 1rem 0 1.4rem;
+    counter-reset: step;
+  }
+  .steps > div {
+    border: 1px solid var(--global-divider-color);
+    border-radius: 8px;
+    padding: 0.8rem 0.9rem;
+    font-size: 0.92rem;
+  }
+  .steps > div::before {
+    counter-increment: step;
+    content: counter(step);
+    display: inline-block;
+    width: 1.6rem;
+    height: 1.6rem;
+    line-height: 1.6rem;
+    text-align: center;
+    border-radius: 50%;
+    background: var(--global-theme-color);
+    color: var(--global-bg-color);
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+  }
+  .embed-frame {
+    width: 100%;
+    height: 820px;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 8px;
+    margin: 0.6rem 0 0.4rem;
+  }
+  .fig-legend {
+    font-size: 0.85rem;
+    color: var(--global-text-color-light);
+  }
+</style>
