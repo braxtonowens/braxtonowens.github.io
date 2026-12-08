@@ -16,6 +16,12 @@ membrane segmentation (MemBrain-seg, for example) comes out as an open "( )" in 
 vesicles, virions and cells are simply gone. That biases anything measured from them: surface area, curvature,
 vesicle size, and the membrane normals used to orient particles.
 
+{% include demos/style.liquid %}
+
+{% include demos/wedge.liquid %}
+
+<div class="caption">Try it: a 2D toy with the beam running vertically (z). Left: the true object, three vesicles seen from the side. Middle: its Fourier transform, with the region no tilt angle measures in red. Right: the image computed from the measured part alone. At ±90° the object is recovered exactly.</div>
+
 [**wedgefill**](https://github.com/braxtonowens/wedgefill) closes those surfaces, and only where the wedge could
 have hidden membrane. It fits a closed triangle mesh to each membrane with three ingredients:
 

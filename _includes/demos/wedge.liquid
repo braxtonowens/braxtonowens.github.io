@@ -1,0 +1,28 @@
+<div id="wedge-demo" class="demo-box">
+  <div class="demo-row">
+    <figure>
+      <canvas data-c="true" title="Click to add a vesicle" style="cursor: crosshair"></canvas>
+      <figcaption>True slice (x–z). Click to add a vesicle.</figcaption>
+    </figure>
+    <figure>
+      <canvas data-c="fourier"></canvas>
+      <figcaption>Fourier transform. Red = never measured.</figcaption>
+    </figure>
+    <figure>
+      <canvas data-c="recon"></canvas>
+      <figcaption>What the tomogram shows.</figcaption>
+    </figure>
+  </div>
+  <div class="demo-controls">
+    <label>Tilt range <strong data-o="tilt"></strong>
+      <input type="range" data-i="tilt" min="20" max="90" step="1" value="60">
+    </label>
+    <label>Noise
+      <input type="range" data-i="noise" min="0" max="100" step="1" value="0">
+    </label>
+    <span>Fourier space lost: <strong data-o="lost"></strong></span>
+    <button type="button" class="btn btn-sm btn-outline-secondary" data-b="clear">Clear</button>
+    <button type="button" class="btn btn-sm btn-outline-secondary" data-b="reset">Reset</button>
+  </div>
+</div>
+<script defer src="{{ '/assets/js/demos/wedge.js' | relative_url }}"></script>

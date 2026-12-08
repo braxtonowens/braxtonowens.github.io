@@ -1,0 +1,18 @@
+<div id="scribble-demo" class="demo-box">
+  <div class="demo-row">
+    <figure style="max-width: 460px">
+      <canvas style="cursor: crosshair; touch-action: none"></canvas>
+      <figcaption data-o="status"></figcaption>
+    </figure>
+  </div>
+  <div class="demo-controls">
+    <span>Paint as:</span>
+    <button type="button" class="btn btn-sm demo-class" data-class="0">membrane</button>
+    <button type="button" class="btn btn-sm demo-class" data-class="1">cell interior</button>
+    <button type="button" class="btn btn-sm demo-class" data-class="2">outside</button>
+    <label><input type="checkbox" data-i="pred" checked> show prediction</label>
+    <button type="button" class="btn btn-sm btn-outline-secondary" data-b="clear">Clear</button>
+    <button type="button" class="btn btn-sm btn-outline-secondary" data-b="example">Example strokes</button>
+  </div>
+</div>
+<script defer src="{{ '/assets/js/demos/scribble.js' | relative_url }}"></script>

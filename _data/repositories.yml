@@ -4,6 +4,8 @@ github_users:
 repo_description_lines_max: 2
 
 github_repos:
+  - braxtonowens/wedgefill
+  - braxtonowens/tomokin
   - teamtomo/imodmodel
   - chanzuckerberg/cryoet-data-portal-backend
 
