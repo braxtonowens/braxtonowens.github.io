@@ -6,6 +6,9 @@ repo_description_lines_max: 2
 github_repos:
   - braxtonowens/wedgefill
   - braxtonowens/tomokin
+  - braxtonowens/torch-localize-motor-3d
+  - braxtonowens/torch-slicepick
+  - cellcanvas/cellcanvas
   - teamtomo/imodmodel
   - chanzuckerberg/cryoet-data-portal-backend
 
