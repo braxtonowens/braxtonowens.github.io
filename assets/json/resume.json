@@ -42,7 +42,7 @@
       "startDate": "2023-08",
       "endDate": "",
       "highlights": [
-        "Fine-tuned foundation models (SAM, masked autoencoders, DINO) in PyTorch to localize low-signal macromolecular complexes in 3D tomograms of bacteria.",
+        "LoRA fine-tuned SAM on cryo-ET data (2 NVIDIA B200 GPUs on a Slurm cluster, 177 GPU-hours) and fine-tuned masked autoencoders and DINO in PyTorch to localize low-signal macromolecular complexes in 3D tomograms of bacteria.",
         "Distilled foundation embedding models (SAM, CryoSIAM, TomoTwin) and developed few-shot segmentation and localization methods in CellCanvas.",
         "Wrote the funded CZI grant proposal \"Recruiting Imaging Scientists for Cryotomogram Machine Learning Interpretation,\" which financed a $65,000 Kaggle competition with 1,136 teams; led the competition end to end.",
         "Contributed data to the CZI CryoET Data Portal.",
